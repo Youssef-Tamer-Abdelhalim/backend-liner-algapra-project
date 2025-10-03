@@ -1,0 +1,20 @@
+{
+  "name": "liner-algapra-system",
+  "version": "1.0.0",
+  "description": "solve any issues in liner algapra",
+  "homepage": "https://github.com/Youssef-Tamer-Abdelhalim/backend-liner-algapra-project#readme",
+  "bugs": {
+    "url": "https://github.com/Youssef-Tamer-Abdelhalim/backend-liner-algapra-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Youssef-Tamer-Abdelhalim/backend-liner-algapra-project.git"
+  },
+  "license": "ISC",
+  "author": "Youssef Tamer",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
